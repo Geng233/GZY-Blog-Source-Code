@@ -2,7 +2,7 @@
 title: 一个批量压缩jpg图片的脚本
 date: 2026-07-10
 tags:
- - python
+ - Python
 categorys: 脚本
 ---
 
